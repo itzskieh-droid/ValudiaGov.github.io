@@ -41,7 +41,6 @@
       font-size: 13.5px;
       line-height: 1.5;
       overflow-x: hidden;
-      /* Classic Windows 7 airy sky & meadow horizon wash */
       background:
         radial-gradient(ellipse at 18% 0%, rgba(164, 224, 255, 0.78) 0%, rgba(255, 255, 255, 0) 52%),
         radial-gradient(ellipse at 85% 6%, rgba(196, 238, 170, 0.55) 0%, rgba(255, 255, 255, 0) 48%),
@@ -61,7 +60,6 @@
       text-decoration: underline;
     }
 
-    /* 1. TOP UTILITY BAR (Windows 7 style) */
     .top-utility-wrap {
       background: linear-gradient(180deg, #ffffff 0%, #eaf4fb 100%);
       border-bottom: 1px solid #cce0f0;
@@ -133,16 +131,13 @@
   transform: rotate(180deg);
 }
 
-
 .gov-toggle-btn:hover .arrow-icon {
   filter: brightness(1.08);
 }
 
-/* Rotate the glossy badge when the banner opens */
 #gov-banner-toggle:checked ~ .top-utility-bar .arrow-icon {
   transform: rotate(180deg);
 }
-
 
     .gov-dropdown-panel {
       display: none;
@@ -179,7 +174,6 @@
       margin-bottom: 3px;
     }
 
-    /* 2. BRAND + TWO-TIER NAVIGATION HEADER */
     .win7-header {
       max-width: 980px;
       width: 100%;
@@ -284,7 +278,6 @@
       cursor: pointer;
     }
 
-    /* Primary & Sub-navigation bar (like Windows 7 top nav + sub-links) */
     .nav-stack {
       border-top: 1px solid #d5e5f2;
       border-bottom: 1px solid #cfe0ee;
@@ -327,7 +320,6 @@
       color: var(--win7-muted);
     }
 
-    /* Notice strip */
     .notice-strip {
       max-width: 980px;
       width: 100%;
@@ -360,7 +352,6 @@
       letter-spacing: 0.4px;
     }
 
-    /* 3. WINDOWS 7 SHOWCASE HERO + RIGHT PROMO TILES */
     .hero-grid {
       max-width: 980px;
       width: 100%;
@@ -382,7 +373,6 @@
       flex-direction: column;
       justify-content: center;
       min-height: 235px;
-      /* Vibrant Windows 7 launch banner gradient with glossy top reflection */
       background:
         linear-gradient(180deg, rgba(255, 255, 255, 0.34) 0%, rgba(255, 255, 255, 0.04) 48%, rgba(0, 50, 95, 0.14) 50%, rgba(0, 40, 80, 0.25) 100%),
         linear-gradient(115deg, #0082d6 0%, #1ea7f5 42%, #49c068 100%);
@@ -390,7 +380,6 @@
       box-shadow: 0 3px 10px rgba(0, 90, 150, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.75);
     }
 
-    /* Giant translucent "7" watermark on the left like the Windows 7 page */
     .win7-showcase::before {
       position: absolute;
       bottom: -36px;
@@ -432,7 +421,6 @@
       align-items: center;
     }
 
-    /* Classic Windows 7 glossy orange & blue buttons */
     .btn-win7-orange {
       display: inline-block;
       padding: 6px 14px;
@@ -473,7 +461,6 @@
       background: rgba(255, 255, 255, 0.28);
     }
 
-    /* Right side stacked promo tiles (like "7 days of Windows 7 savings" & "Top 10 reasons") */
     .side-tiles {
       display: flex;
       flex-direction: column;
@@ -531,7 +518,6 @@
       z-index: 1;
     }
 
-    /* 4. MAIN THREE-COLUMN WINDOWS 7 CONTENT GRID */
     .win7-main {
       max-width: 980px;
       width: 100%;
@@ -553,7 +539,6 @@
       border-bottom: 1px solid #d4e3f0;
     }
 
-    /* Left Rail */
     .left-rail-block {
       margin-bottom: 22px;
       padding-bottom: 14px;
@@ -588,7 +573,6 @@
       margin-bottom: 5px;
     }
 
-    /* Center Column: Numbered "Get to know" style + Portals + News */
     .center-col {
       min-width: 0;
     }
@@ -714,7 +698,6 @@
       color: var(--win7-muted);
     }
 
-    /* Right Sidebar */
     .right-rail-box {
       background: linear-gradient(180deg, #f8fcff 0%, #eef6fc 100%);
       border: 1px solid #d4e5f2;
@@ -766,7 +749,6 @@
       background: linear-gradient(180deg, #ffad42 0%, #e87707 100%);
     }
 
-    /* 5. WINDOWS 7 MULTI-COLUMN SITEMAP FOOTER */
     .win7-footer-wrap {
       margin-top: auto;
       background: linear-gradient(180deg, #eef6fc 0%, #dcebf7 100%);
@@ -836,7 +818,7 @@
 .showcase-inner {
   position: relative;
   z-index: 1;
-  padding-left: 165px; /* Leaves room on the left for the coat of arms */
+  padding-left: 165px;
 }
 
 .win7-showcase::before {
@@ -901,7 +883,7 @@
         text-align: center;
       }
     }
-    
+
 .aero-arrow-right {
   display: inline-flex;
   align-items: center;

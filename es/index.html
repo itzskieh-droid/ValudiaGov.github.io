@@ -1,12 +1,11 @@
 <html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ValudiaGov | Incio</title>
-    
+
     <style>
     @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
 
-/* Modern System CSS Variable Color Palette Definitions */
 :root {
   --primary-blue: #1d70b8;
   --primary-dark: #00457c;
@@ -17,7 +16,6 @@
   --panel-tint: #f0f4f8;
 }
 
-/* Clean System Font Stack Configurations */
 body {
   font-family: "Noto Sans", sans-serif;
   margin: 0;
@@ -29,8 +27,7 @@ body {
   flex-direction: column;
   min-height: 100vh;
 }
-        
-        /* 1. NO-JS INTERACTIVE GOVERNMENT BANNER STYLES */
+
         .gov-banner-wrapper {
             width: 100%;
             background-color: #ffffff;
@@ -56,7 +53,6 @@ body {
             align-items: center;
         }
 
-        /* Flag Image Custom Properties */
         .flag-icon {
             height: 11px;
             width: auto;
@@ -83,14 +79,13 @@ body {
             display: inline-block;
             transition: transform 0.2s ease;
         }
-        
+
         .gov-dropdown-panel {
-            display: none !important; /* Default hidden state wrapper layout */
+            display: none !important; 
             background-color: var(--panel-tint);
             border-top: 1px solid var(--border-color);
         }
 
-        /* CSS Architecture Logic Toggles */
         #gov-banner-toggle:checked ~ .gov-dropdown-panel {
             display: block !important;
         }
@@ -126,7 +121,6 @@ body {
             color: var(--text-muted);
         }
 
-        /* 2. PRIMARY NAVIGATION HEADER */
         .main-header {
             background-color: var(--primary-blue);
             color: #ffffff;
@@ -178,7 +172,6 @@ body {
             background-color: rgba(255, 255, 255, 0.15);
         }
 
-        /* 3. STRUCTURAL CONTENT CONTAINER LAYOUTS */
         .container {
             max-width: 800px;
             margin: 60px auto;
@@ -200,7 +193,6 @@ body {
             margin-bottom: 40px;
         }
 
-        /* Alpha Platform Callout Info Box */
         .info-box {
             background-color: #ffffff;
             border: 1px solid var(--border-color);
@@ -230,7 +222,6 @@ body {
             border: 1px solid var(--border-color);
         }
 
-        /* Interactive Newsletter Alerts Section Block */
         .signup-section {
             background-color: #ffffff;
             border: 1px solid var(--border-color);
@@ -288,7 +279,6 @@ body {
             background-color: var(--primary-dark);
         }
 
-        /* 4. FOOTER POSITIONING */
         footer {
             border-top: 1px solid var(--border-color);
             background-color: #ffffff;
@@ -304,7 +294,6 @@ body {
             justify-content: flex-end;
         }
 
-        /* 5. RESPONSIVE MEDIA ADJUSTMENT LAYERS */
         @media (max-width: 650px) {
             .gov-banner {
                 flex-direction: column;
@@ -341,18 +330,18 @@ body {
                 margin: 30px auto;
             }
         }
-    
+
 .navbar {
   display: flex;
-  align-items: center;         /* Centers everything vertically */
-  justify-content: space-between; /* Pushes logo left and links right */
-  background-color: #1a65b1;   /* Matches your blue background */
-  padding: 10px 20px;          /* Adds breathing room */
+  align-items: center;         
+  justify-content: space-between; 
+  background-color: #1a65b1;   
+  padding: 10px 20px;          
 }
 
 .logo-group {
   display: flex;
-  align-items: center;         /* Centers the logo image with the text */
+  align-items: center;         
   gap: 10px;                  
 }
         #site-lang-picker {
@@ -366,7 +355,7 @@ body {
   font-weight: 500;
   cursor: pointer;
   outline: none;
-  margin-left: 15px; /* Adds space after the 'About' link */
+  margin-left: 15px; 
   transition: border-color 0.2s;
 }
 
@@ -374,9 +363,8 @@ body {
   border-color: #ffffff;
 }
 
-/* Style the popup choices overlay box container */
 #site-lang-picker option {
-  background-color: #1d70b8; /* Matches your header background color profile */
+  background-color: #1d70b8; 
   color: #ffffff;
 }
 
@@ -388,7 +376,7 @@ body {
   color: #ffffff;
   font-family: "Noto Sans", sans-serif;
   line-height: 1.2;
-  
+
   width: 140px;           
   min-width: 140px;       
   overflow: hidden;       
@@ -413,11 +401,10 @@ body {
 <style>undefined</style></head>
 <body>
 
-    
     <div class="gov-banner-wrapper">
         <div class="gov-banner">
             <div class="gov-banner-left">
-                <!-- Swapped flag placeholder for the designated image resource file -->
+
                 <img src="https://valudia.org/images/CoaMaker (2).png" alt="Valudian Flag" class="flag-icon">
                 <span>Un sitio web oficial del gobierno de Valudia.</span>
             </div>
@@ -428,13 +415,11 @@ body {
             </div>
         </div>
 
-        <!-- Hidden checkbox logic block -->
         <input type="checkbox" id="gov-banner-toggle" style="display: none !important;">
 
-        <!-- Expanding Informational Panel Drawer -->
         <div class="gov-dropdown-panel">
             <div class="gov-dropdown-content">
-                
+
                 <div class="gov-explanation-column">
                     <strong>Los sitios web oficiales usan .org</strong>
                     <p>Las URL de los sitios web oficiales del gobierno terminan en .org. Antes de compartir información confidencial, asegúrese de estar en un sitio web oficial del gobierno.</p>
@@ -446,7 +431,6 @@ body {
         </div>
     </div>
 
-    
     <header class="main-header">
         <div class="header-content">
             <div class="header-brand"><img src="https://valudia.org/images/valudiagov1.png" style="height: 40px; width: auto; vertical-align: middle;" <="" div=""></div>
@@ -461,8 +445,7 @@ body {
                         <option value="en">English</option>
                          <option value="es">Español</option>
                             <option value="fr">Français</option>
-                        
-    <!-- Add more languages as needed -->
+
   </select>
 </li>
 
@@ -476,12 +459,10 @@ body {
         </div>
     </header>
 
-    
     <main class="container">
         <h2 class="construction-heading">🚧 Esta página está en construcción.</h2>
         <p class="status-message">Este sitio web se encuentra actualmente en desarrollo. Por favor, vuelva más tarde para ver las actualizaciones.</p>
 
-        <!-- Dynamic Content Information Display Section Callout Card -->
 <div class="info-box">
             <div class="info-icon">i</div>
             <div>
@@ -490,12 +471,10 @@ body {
             </div>
         </div>
 
-        
 <section class="signup-section"> 
   <h3>Recibir notificaciones de lanzamiento</h3> 
   <p>Ingrese su dirección de correo electrónico para recibir notificaciones inmediatas cuando los portales y herramientas del sistema estén en línea.</p> 
-  
-  <!-- Put your NEW newly generated Google Web App URL link here -->
+
   <form class="signup-form" id="launch-form" action="https://script.google.com/macros/s/AKfycbxMIKiBcy20-zYO4IsoBYDaEsFn8R08jz89SDmRXO4bhYceFsBHmbI28VTtnUt6F_Ch/exec" method="POST"> 
     <div style="display:none;">
   <label for="honeypot_field">Leave this field blank</label>
@@ -515,7 +494,7 @@ body {
 
   launchForm.addEventListener('submit', function(event) {
     event.preventDefault();
-    
+
     const honeypot = document.getElementById('honeypot_field').value;
     if (honeypot) {
 
@@ -528,7 +507,7 @@ body {
 
     launchBtn.disabled = true;
     launchBtn.innerText = "Enviando...";
-    
+
     statusMsg.style.display = "block";
     statusMsg.style.color = "#666";
     statusMsg.innerText = "Procesando envío...";
@@ -559,11 +538,8 @@ body {
   });
 </script>
 
-
-
     </main>
 
-    
     <footer>
         <div class="footer-content">
             <div>© Gobierno de Valudia 2026</div>
@@ -572,41 +548,36 @@ body {
 
     <script>
   function changeSiteLanguage(targetLang) {
-    // 1. Establish the maximum duration cookie rule to honor user intent 
+
     document.cookie = "lang_redirect_done=true; path=/; max-age=86400";
 
     const currentPath = window.location.pathname;
-    
-    // 2. Identify and cleanly extract current localized directory keys
-    // This regex looks for /en/, /es/, /fr/, etc. at the start of your path
+
     const langRegex = /^\/(en|es|fr)\//;
-    
+
     let newPath;
     if (langRegex.test(currentPath)) {
-        // Swap out the existing language folder code for the new selection target
+
         newPath = currentPath.replace(langRegex, '/' + targetLang + '/');
     } else {
-        // If they are on a root path with no folder identifier, append it cleanly
+
         newPath = '/' + targetLang + currentPath;
     }
-    
-    // 3. Complete the client-side navigation routine
+
     window.location.href = newPath;
   }
 
-  // 4. Auto-highlight the current language options variant during execution paint
   document.addEventListener("DOMContentLoaded", function() {
     const langPicker = document.getElementById('site-lang-picker');
     const pathMatch = window.location.pathname.match(/^\/(en|es|fr)\//);
-    
+
     if (pathMatch && langPicker) {
         langPicker.value = pathMatch[1];
     } else if (langPicker) {
-        langPicker.value = 'en'; // Default fallback highlight state
+        langPicker.value = 'en'; 
     }
   });
 </script>
-
 
 <script>
       const locations = [
@@ -637,9 +608,9 @@ function updateClockNumbers() {
 function rotateLocation() {
   const locationEl = document.getElementById('header-location');
   if (!locationEl) return;
-  
+
   locationEl.classList.add('fade-out');
-  
+
   setTimeout(() => {
     currentIndex = (currentIndex + 1) % locations.length;
     locationEl.textContent = locations[currentIndex].name;
